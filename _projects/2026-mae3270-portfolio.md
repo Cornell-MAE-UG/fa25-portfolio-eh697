@@ -37,14 +37,18 @@ The selected material is a 0.5 in diameter rod of aged Ti-6Al-4V. The MATLAB cod
 %% Define Geometry and Material Properties
 
 material = "Ti-6Al-4V"
-L = 18;                 % length in inches
-r = 0.25;               % radius in inches
-E = (16.4)*10^6;        % Poisson's ratio
-s_y = (138)*10^3;       % Yield Strength in psi
-I = (pi/4)*(r^4);       % Moment of Inertia
-KIC =  (74.6)*10^3      % Fracture Toughness (psi sqrt(in))
-s_y_fatigue = 90*10^3   % Yield Strength in psi 
-a = 0.04                % crack depth in inches
+L = 18;                 % length (in)
+r = 0.25;               % radius (in)
+E = (16.4)*10^6;        % Poisson's ratio (psi)
+s_y = (138)*10^3;       % Yield Strength (psi)
+I = (pi/4)*(r^4);       % Moment of Inertia (in^4)
+csx = pi*r^2;           % Cross-Sectional Area (in^2)
+vol = csx*L;            % Volume (in^3)
+rho = 0.16;             % Density (lbs/in^3)
+KIC =  (74.6)*10^3      % Fracture Toughness (psi-sqrt(in))
+s_y_fatigue = 90*10^3   % Yield Strength (psi)
+a = 0.04                % crack depth (in)
+cost_unit = 12.4;        % price in USD/lbs
 
 T_max = 600;            % Max Torque to be rated to (lbf-in)
 
@@ -61,11 +65,17 @@ X_crack = KIC/KI;
 
 X_fatigue = s_y_fatigue/s_max;
 
+weight = rho*vol;
+
+total_cost = cost_unit*weight;
+
 disp("The maximum stress is " + s_max*.001 + " ksi")
 disp("The deflection at 600 lbf-in is " + d_max + " inches")
 disp("The safety factor to yielding is " + X_yield)
-disp("The safety factor to crack growth for a crack depth of 0.04in is " + X_crack)
+disp("The safety factor to crack growth for a = 0.04 in is " + X_crack)
 disp("The safety factor to fatigue at 10^5 cycles is " + X_fatigue)
+disp("The weight is " + weight + " lbs")
+disp("The price of the wrench is $" + total_cost)
 ```
 
 This code outputs the following results:
@@ -78,7 +88,18 @@ This code outputs the following results:
 
 - The safety factor to fatigue at 10^5 cycles is 1.8408, which satisfies the minimum XS = 1.5
 
-Additionally, Granta EduPack
+- The weight is 0.56549 lbs, which seems reasonable for a torque wrench
+
+- The material cost for one wrench is $7.01. Though this is not a final cost (given that it does not include the price of something like a grip, the drive, and manufacturing costs), it seems like a reasonable material cost
+
+Additionally, Granta EduPack gives the following information:
+
+- Ti-6Al-4V has excellent resistance to fresh and salt water, weak acids, weak alkalis, UV radiatoin, and oxidation at 500C, as well as acceptable resistance to strong acids and strong alkalis.
+
+- Ti-6Al-4V is excellent for metal casting, which would likely be the preferred manufacturing method for mass-producing a consumer product. Nonetheless, Ti-6Al-4V is also machinable enough to easily be manufactured on something like a horizontal lathe.
+
+- Ti-6Al-4V is recyclable, satisfying the environmental constraint of this project.
+
 
 ## CAD
 
