@@ -70,10 +70,10 @@ disp("The safety factor to fatigue at 10^5 cycles is " + X_fatigue)
 
 This code outputs the following results:
 
-**- The deflection at 600 lbf-in is 1.2879 inches, so the deflection is greater than 1 inch**
+- The deflection at 600 lbf-in is 1.2879 inches, so the deflection is greater than 1 inch
 
-**- The safety factor to yielding is 2.8225, which satisfies the minimum X0 = 2**
+- The safety factor to yielding is 2.8225, which satisfies the minimum X0 = 2
 
-**- The safety factor to crack growth for a crack depth of 0.04in is 3.843, which satisfies the minimum XK = 2**
+- The safety factor to crack growth for a crack depth of 0.04in is 3.843, which satisfies the minimum XK = 2
 
-**- The safety factor to fatigue at 10^5 cycles is 1.8408, which satisfies the minimum XS = 1.5**
+- The safety factor to fatigue at 10^5 cycles is 1.8408, which satisfies the minimum XS = 1.5
