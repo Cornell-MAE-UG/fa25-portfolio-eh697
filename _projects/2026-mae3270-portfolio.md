@@ -15,6 +15,8 @@ This semester in MAE 3270 - Mechanics of Materials, the class final homework ass
 
 ## Design Criteria
 
+The following design criteria were stipulated in the homework assignment:
+
 **- The wrench must sustain a fully reversed torque of T = ±600 in-lbf for 10^5 cycles.** 
 
 **- Attain at least a deflection of 1 inch at the rated torque of 600 in-lbf.**
@@ -65,3 +67,13 @@ disp("The safety factor to yielding is " + X_yield)
 disp("The safety factor to crack growth for a crack depth of 0.04in is " + X_crack)
 disp("The safety factor to fatigue at 10^5 cycles is " + X_fatigue)
 ```
+
+This code outputs the following results:
+
+**- The deflection at 600 lbf-in is 1.2879 inches, so the deflection is greater than 1 inch**
+
+**- The safety factor to yielding is 2.8225, which satisfies the minimum X0 = 2**
+
+**- The safety factor to crack growth for a crack depth of 0.04in is 3.843, which satisfies the minimum XK = 2**
+
+**- The safety factor to fatigue at 10^5 cycles is 1.8408, which satisfies the minimum XS = 1.5**
