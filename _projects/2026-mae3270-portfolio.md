@@ -31,6 +31,12 @@ Additionally, the selected material should be reasonably priced, reasonably mach
 
 ## Hand Calculations
 
+The analysis is done under the assumption that the wrench will see a pure bending load caused by a point force applied at its end as shown in the FBD below:
+
+<div style="text-align: center;">
+  <img src="{{ '/assets/images/torque_wrench_fbd.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+</div>
+
 The selected material is a 0.5 in diameter rod of aged Ti-6Al-4V. The MATLAB code below shows the calculations performed to verify that all requirements were met:
 
 ```matlab
