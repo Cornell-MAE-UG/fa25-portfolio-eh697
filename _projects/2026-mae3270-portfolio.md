@@ -77,3 +77,13 @@ This code outputs the following results:
 - The safety factor to crack growth for a crack depth of 0.04in is 3.843, which satisfies the minimum XK = 2
 
 - The safety factor to fatigue at 10^5 cycles is 1.8408, which satisfies the minimum XS = 1.5
+
+Additionally, Granta EduPack
+
+## CAD
+
+After determining the dimensions that satisfy the design requirements, we created a CAD model of the torque wrench, shown below.
+
+## Finite Element Analysis
+
+To verify the results obtained with our hand calculations, we performed the finite element analysis shown below.
