@@ -16,8 +16,11 @@ This semester in MAE 3270 - Mechanics of Materials, the class final homework ass
 ## Design Criteria
 
 **- The wrench must sustain a fully reversed torque of T = ±600 in-lbf for 10^5 cycles.** 
+
 **- Attain at least a deflection of 1 inch at the rated torque of 600 in-lbf.**
+
 **- Safety factor of X = 2 for yield failure** 
-**- Safety factor of XK = 2 for crack growth from an assumed crack of depth 0.04 inches
-(1 mm).
- fatigue stress safety factor of XS = 1.5.
+
+**- Safety factor of XK = 2 for crack growth from an assumed crack of depth 0.04 inches (1 mm).**
+
+**- Fatigue stress safety factor of XS = 1.5.**

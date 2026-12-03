@@ -8,3 +8,7 @@ gem "jekyll-include-cache"
 gem "jekyll-feed"
 
 gem "github-pages", group: :jekyll_plugins
+gem "csv"
+gem "base64"
+gem "webrick"
+gem "bigdecimal", ">= 4.1"
