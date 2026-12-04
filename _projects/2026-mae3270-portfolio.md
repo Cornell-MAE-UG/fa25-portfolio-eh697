@@ -36,6 +36,7 @@ L = 16;                 % Length (in)
 h = 0.45;               % Beam Height (in)
 b = 0.5;                % Beam Base (in)
 I = (1/12)*b*h^3;       % Moment of Inertia (in^4)
+E = 32*10^6;            % Young's Modulus (psi)
 y = h/2;                % Max distance from neutral axis (in)
 
 T_max = 600;            % Max torque design is rated to (lbf-in)
@@ -51,7 +52,7 @@ disp("The deflection at 600 lbf-in is " + d_max + " inches")
 This script yields the following results:
 
 - The maximum stress is 35.5556 ksi
-- The load point deflection at 600 lbf-in is 0.82224 inches
+- The load point deflection at 600 lbf-in is 0.4214 inches
 
 ## New Design
 ### Design Criteria
