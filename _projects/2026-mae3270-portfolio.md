@@ -11,33 +11,80 @@ _[Elias Herrera Hernandez](mailto:eh697@cornell.edu),
 
 ## Project Description
 
-This semester in MAE 3270 - Mechanics of Materials, the class final homework assignment consisted of designing a horizontally-indicating torque wrench within a set of design constraints. This project provided students with the opportunity to combine multiple concepts studied in the class, focused on failure theories covering yielding, crack propagation, and fatigue, to design a mechanically sound product.
+This semester in MAE 3270 - Mechanics of Materials, the class final homework assignment consisted of two parts:
 
-## Design Criteria
+First, analyzing using hand calculations and FEA a given baseline design for a horizontally-indicating torque wrench.
 
-The following design criteria were stipulated in the homework assignment:
+Second, improving the design of this horizontally-indicating torque wrench within a set of design constraints. 
 
-**- The wrench must sustain a fully reversed torque of T = ±600 in-lbf for 10^5 cycles.** 
+This project provided students with the opportunity to combine multiple concepts studied in the class, focused on failure theories covering yielding, crack propagation, and fatigue, to design a mechanically sound product.
 
-**- Attain at least a deflection of 1 inch at the rated torque of 600 in-lbf.**
-
-**- Safety factor of X0 = 2 for yield failure** 
-
-**- Safety factor of XK = 2 for crack growth from an assumed crack of depth 0.04 inches (1 mm).**
-
-**- Fatigue stress safety factor of XS = 1.5.**
-
-Additionally, the selected material should be reasonably priced, reasonably machinable, recyclable, corrosion resistant, and the final design should be reasonably light.
-
-## Hand Calculations
-
-The analysis is done under the assumption that the wrench will see a pure bending load caused by a point force applied at its end as shown in the FBD below:
+## Baseline Design
+### Hand Calculations
+The analysis is done under the assumption that the wrench will see pure bending stress caused by a point force applied at its end as shown in the FBD below:
 
 <div style="text-align: center;">
   <img src="{{ '/assets/images/torque_wrench_fbd.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
 </div>
 
-The selected material is a 0.5 in diameter rod of aged Ti-6Al-4V. The MATLAB code below shows the calculations performed to verify that all requirements were met:
+The MATLAB script below is used to calculate the maximum normal stress and deflection of the load point for the baseline design.
+
+```matlab
+%% Define Geometry and Material Properties
+
+L = 16;                 % Length (in)
+h = 0.45;               % Beam Height (in)
+b = 0.5;                % Beam Base (in)
+I = (1/12)*b*h^3;       % Moment of Inertia (in^4)
+y = h/2;                % Max distance from neutral axis (in)
+
+T_max = 600;            % Max torque design is rated to (lbf-in)
+
+%% Hand Calculations
+
+s_max = (T_max*y)/I;
+d_max = (T_max*L^2)/(3*E*I); 
+
+disp("The maximum stress is " + s_max*.001 + " ksi")
+disp("The deflection at 600 lbf-in is " + d_max + " inches")
+```
+This script yields the following results:
+
+- The maximum stress is 35.5556 ksi
+- The load point deflection at 600 lbf-in is 0.82224 inches
+
+## New Design
+### Design Criteria
+
+The following design criteria were stipulated in the homework assignment:
+
+- The wrench must sustain a fully reversed torque of T = ±600 in-lbf for 10^5 cycles.
+- Attain at least a deflection of 1 inch at the rated torque of 600 in-lbf.
+- Safety factor of X0 = 2 for yield failure
+- Safety factor of XK = 2 for crack growth from an assumed crack of depth 0.04 inches (1 mm).
+- Fatigue stress safety factor of XS = 1.5.
+
+Additionally, the selected material should be reasonably priced, reasonably machinable, recyclable, corrosion resistant, and the final design should be reasonably light.
+
+### Hand Calculations
+
+The new design is analyzed using hand calculations with the same assumptions as for the baseline design (pure bending stress caused by a point force applied at its end).
+
+The selected material is a 0.5 in diameter rod of aged Ti-6Al-4V. 
+
+Ti-6Al-4V has the following mechanical properties:
+- Yield Strength = 138 ksi
+- Young's Modulus = 16.4 Msi
+- Density = 0.16 lbs/in^3
+- Fracture Toughness = 74.6 ksi-sqrt(in)
+
+Further, the S-N Curve below gives a conservative yield strength at 10^5 cycles of 90ksi.
+
+<div style="text-align: center;">
+  <img src="{{ '/assets/images/ti6al4v_sn_curve.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+</div>
+
+The MATLAB code below shows the calculations performed to verify that all requirements were met:
 
 ```matlab
 %% Define Geometry and Material Properties
@@ -45,7 +92,7 @@ The selected material is a 0.5 in diameter rod of aged Ti-6Al-4V. The MATLAB cod
 material = "Ti-6Al-4V"
 L = 18;                 % length (in)
 r = 0.25;               % radius (in)
-E = (16.4)*10^6;        % Poisson's ratio (psi)
+E = (16.4)*10^6;        % Young's Modulus (psi)
 s_y = (138)*10^3;       % Yield Strength (psi)
 I = (pi/4)*(r^4);       % Moment of Inertia (in^4)
 csx = pi*r^2;           % Cross-Sectional Area (in^2)
@@ -106,11 +153,16 @@ Additionally, Granta EduPack gives the following information:
 
 - Ti-6Al-4V is recyclable, satisfying the environmental constraint of this project.
 
-
-## CAD
+### CAD
 
 After determining the dimensions that satisfy the design requirements, we created a CAD model of the torque wrench, shown below.
 
-## Finite Element Analysis
+### Finite Element Analysis
 
 To verify the results obtained with our hand calculations, we performed the finite element analysis shown below.
+
+## Reflection
+1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?
+2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?
+3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?
+4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
