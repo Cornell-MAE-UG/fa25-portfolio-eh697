@@ -13,7 +13,7 @@ _[Elias Herrera Hernandez](mailto:eh697@cornell.edu),
 
 This semester in MAE 3270 - Mechanics of Materials, the class final homework assignment consisted of two parts:
 
-First, analyzing using hand calculations and FEA a given baseline design for a horizontally-indicating torque wrench.
+First, analyzing a given baseline design for a horizontally-indicating torque wrench using hand calculations and FEA.
 
 Second, improving the design of this horizontally-indicating torque wrench within a set of design constraints. 
 
