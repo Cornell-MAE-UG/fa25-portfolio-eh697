@@ -156,14 +156,49 @@ Additionally, Granta EduPack gives the following information:
 
 ### CAD
 
-After determining the dimensions that satisfy the design requirements, we created a CAD model of the torque wrench, shown below.
+After determining the dimensions that satisfy the design requirements, we created a CAD model of the torque wrench in Solidworks, shown below.
+
+<div style="text-align: center;">
+  <img src="{{ '/assets/images/3270_TR_CAD.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+</div>
+
+<br>
+It features an 18" long handle with 0.5" diameter made of aged Ti-6Al-4V (as determined by our hand calcs above) and a square drive of dimensions 0.375"x0.375"x0.0.4" with a 0.1" fillet at the base (as specified by the problem statement). The drive is attached to the handle via a perpendicular cylinder –– a piece that could be easily welded on to the main handle or cast with the handle as one piece.
 
 ### Finite Element Analysis
 
 To verify the results obtained with our hand calculations, we performed the finite element analysis shown below.
 
+To model a 600 in-lbs torque, we applied a 33.33 lbf force at the end of the 18" long handle (33.33*18=600) with a fixed constraint on the square drive as specified by the problem statement. 
+
+<div style="text-align: center;">
+  <img src="{{ '/assets/images/3270_TR_Setup.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+</div>
+
+<br>
+We then solved for Von Mises stress (since Ti-6Al-4V is ductile) and total deformation. When plotting the stress, we both plotted stress over the entire wrench as well as just the handle, since the sharp edges on the square drive created stress concentrations that resulted in a misleading max stress unrelated to our handle-only calculations. Stress is shown below. 
+
+<div style="text-align: center;">
+  <img src="{{ '/assets/images/3270_Full_TR_Results.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+</div>
+
+<div style="text-align: center;">
+  <img src="{{ '/assets/images/3270_TR_Results.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+</div>
+<br>
+When probing just the handle part of the torque wrench, the max stress is 48.835 ksi. This yields an FOS of 2.825. Our hand calculations predicted an FOS of 2.823 so these results agree extremely well (0.07% relative difference). The marginally different FOS values are likely due to the small amount of additional fillet material at the base of  the CAD model and the finite number of elements in the Ansys model. Deformation is also shown below. 
+
+<div style="text-align: center;">
+  <img src="{{ '/assets/images/3270_TR_Deflection.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+</div>
+<br>
+Deflection at the handle is 1.31" relative to a predicted 1.29" (1.54% relative difference). These results agree well and the difference is also explainable by the discrepancy between a single solid cylinder and our full CAD model –– in the CAD model, the driver connector is able to twist in torsion which adds additional compliance.
+
 ## Reflection
-1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?
-2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?
-3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?
-4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
+1. <b>Other manufacturing and selling considerations</b>: If we were going to manufacture and sell our design, we would first and foremost want it to be recyclable and corrosion resistant so that it could last a long time in adverse conditions and not be harmful to discard when its life was over. This would likely involve minimal plastic / non-metal components. A primarily metal construction would also increase aesthetic value. 
+
+2. <b>Additional knowledge and skills required to fully design, cost and manufacture a torque wrench:</b> If I actually needed to get this design to market from scratch, I would need to learn a lot about the economics of selling a commodity manufactured on a large scale, particularly with regards to pricing and advertising / finding dealers. I would also want to learn more about how how casting works as a manufacturing process. 
+
+3. <b>Aquiring the requisite knowledge:</b> Beyond Google search and AI, I would turn to academic / industry experts, classes, libraries, and textbooks. In my opinion, talking to more knowledgeable people who are also passionate about the same subject is the most effective way to learn. 
+
+4. <b>Why is lifelong learning essential? How do I plan to approach it?</b> Lifelong learning is essential because it's the only way to become a better person. With reference to being a good engineer specifically, it is what will allow me to make the most meaningful contributions to the world that I possibly can. I plan on being a lifelong learner by never allowing myself to become complacent with what I know and can do (I don't think this will be insanely hard –– I get bored easily).
