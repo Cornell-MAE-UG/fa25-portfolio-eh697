@@ -1,15 +1,10 @@
 ---
 layout: project
-title: MAE 3230
+title: MAE 3260
 description: Class Assignment
 image: /assets/images/ECVT.png
 ---
-
-
-## **Collaborators:**
-_[Andrew Peene](mailto:cjf226@cornell.edu), [Connor Hyde](mailto:eh697@cornell.edu), [Elias Herrera Hernandez](mailto:eh697@cornell.edu), [Trevor Boshnack](mailto:rjg327@cornell.edu)_
-
-# MAE 3260 Final Group Work: Exploring a System of Interest — Report
+# Final Group Work: Exploring a System of Interest — Report
 
 **Title:** Shift Happens
 
@@ -30,10 +25,10 @@ In this report, we explore three options for the controller of this system: PD, 
 
 | Student | Task / Role |
 |---|---|
-| Andrew Peene | Create a PID controller and block diagram. Write about the system response when given engine performance data. |
-| Connor Hyde | Create a PD controller and PD-specific block diagram, compare the PD controller to other controllers, and work on the report with the group. |
-| Elias Herrera Hernandez | Create a PI controller and block diagram, discuss performance metrics. |
-| Trevor Boshnack | Compile data and create Simulink models for different controllers. |
+| [Andrew Peene](mailto:asp254@cornell.edu) | Create a PID controller and block diagram. Write about the system response when given engine performance data. |
+| [Connor Hyde](mailto:cph72@cornell.edu) | Create a PD controller and PD-specific block diagram, compare the PD controller to other controllers, and work on the report with the group. |
+| [Elias Herrera Hernandez](mailto:eh697@cornell.edu) | Create a PI controller and block diagram, discuss performance metrics. |
+| [Trevor Boshnack](mailto:tjb287@cornell.edu) | Compile data and create Simulink models for different controllers. |
 
 ## MAE 3260 Concepts and Skills Used
 
