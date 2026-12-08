@@ -13,7 +13,7 @@ image: /assets/images/ECVT.png
 
 ## Collaborators
 
-_[Andrew Peene](mailto:cjf226@cornell.edu), [Connor Hyde](mailto:eh697@cornell.edu), [Elias Herrera Hernandez](mailto:eh697@cornell.edu), and [Trevor Boshnack](mailto:rjg327@cornell.edu)_
+_[Andrew Peene](mailto:asp254@cornell.edu), [Connor Hyde](mailto:cph72@cornell.edu), [Elias Herrera Hernandez](mailto:eh697@cornell.edu), and [Trevor Boshnack](mailto:tjb287@cornell.edu)_
 
 ## Abstract
 
