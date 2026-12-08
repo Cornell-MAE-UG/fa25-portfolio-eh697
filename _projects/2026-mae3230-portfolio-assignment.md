@@ -7,8 +7,8 @@ image: /assets/images/vacuum_pump.jpg
 
 ## **Collaborators:** ##
 _[Cole Finnan](mailto:cjf226@cornell.edu),
-_[Elias Herrera Hernandez](mailto:eh697@cornell.edu),
-_[Magnus Carson](mailto:mac624@cornell.edu),
+[Elias Herrera Hernandez](mailto:eh697@cornell.edu),
+[Magnus Carson](mailto:mac624@cornell.edu),
 [Rory Grant](mailto:rjg327@cornell.edu), [Sava Iliev](mailto:si293@cornell.edu)_
 
 We will be disassembling and analyzing a vacuum pump. 
