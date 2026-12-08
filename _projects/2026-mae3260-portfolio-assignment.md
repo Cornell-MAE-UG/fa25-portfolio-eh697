@@ -29,7 +29,6 @@ In this report, we explore three options for the controller of this system: PD, 
 | [Connor Hyde](mailto:cph72@cornell.edu) | Create a PD controller and PD-specific block diagram, compare the PD controller to other controllers, and work on the report with the group. |
 | [Elias Herrera Hernandez](mailto:eh697@cornell.edu) | Create a PI controller and block diagram, discuss performance metrics. |
 | [Trevor Boshnack](mailto:tjb287@cornell.edu) | Compile data and create Simulink models for different controllers. |
-<br>
 
 ## MAE 3260 Concepts and Skills Used
 
