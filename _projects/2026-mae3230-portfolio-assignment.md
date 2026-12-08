@@ -20,5 +20,14 @@ We will be focusing on an Edwards E2-M8 pump, which is a two-stage rotary vane d
 The videos below detail our disassembly process as well as an analysis of the fluid mechanics of the device.
 
 <div align="center">
-  <iframe width="560" height="315" src="https://www.youtube.com/watch?v=NXtdSeN3S90" title="Teardown video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  <iframe 
+    width="560" 
+    height="315" 
+    src="https://youtube.com" 
+    title="Teardown video" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" 
+    allowfullscreen>
+  </iframe>
 </div>
