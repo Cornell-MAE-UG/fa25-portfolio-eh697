@@ -1,9 +1,10 @@
 ---
 layout: project
-title: MAE 3270 - Horizontally Indicating Torque Wrench
+title: MAE 3270
 description: Class Assignment
 image: /assets/images/torque-wrench.jpg
 ---
+# Horizontally INdicating Torque Wrench
 
 ## **Collaborators:** ##
 _[Elias Herrera Hernandez](mailto:eh697@cornell.edu),
