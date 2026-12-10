@@ -6,6 +6,9 @@ image: /assets/images/torque-wrench.jpg
 ---
 # Horizontally Indicating Torque Wrench
 
+## **Collaborators:** ##
+_[Elias Herrera Hernandez](mailto:eh697@cornell.edu), [Sava Iliev](mailto:si293@cornell.edu)_
+
 ## Baseline Design
 ### Hand Calculations
 The analysis is done under the assumption that the wrench will see pure bending stress caused by a point force applied at its end as shown in the FBD below:
